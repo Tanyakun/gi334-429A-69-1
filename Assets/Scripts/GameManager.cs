@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -108,6 +109,16 @@ public class GameManager : MonoBehaviour
 	private int year = 1600;
 	public int Year { get { return year; } set { year = value; } }
 
+	[SerializeField]
+	private Unit winner;
+
+	[SerializeField]
+	private Unit loser;
+
+	[SerializeField]
+	private Faction curForeignFaction; //cur Faction that player's meeting
+	public Faction CurForeignFaction { get { return curForeignFaction; } set { curForeignFaction = value; } }
+
 	public static GameManager instance;
 
     void Awake()
@@ -127,6 +138,8 @@ public class GameManager : MonoBehaviour
         GenerateAllEuropeanExplorerUnits();
         GenerateAllNativeTowns();
         GenerateAllNativeUnits();
+
+        ShowFirstKingDialogText();
     }
 
     // Update is called once per frame
@@ -402,7 +415,7 @@ public class GameManager : MonoBehaviour
         GameObject obj = Instantiate(landUnitPrefab, hex.Pos, Quaternion.identity, ship.PassengerParent.transform);
         LandUnit unit = obj.GetComponent<LandUnit>();
 
-        unit.UnitInit(this, faction, landUnitData[unitId]);
+        unit.UnitInit(this, UIManager.instance, faction, landUnitData[unitId]);
         unit.SetupPosition(hex);
 
         unit.UnitStatus = UnitStatus.OnBoard;
@@ -497,7 +510,7 @@ public class GameManager : MonoBehaviour
         GameObject obj = Instantiate(landUnitPrefab, hex.Pos, Quaternion.identity, faction.UnitParent);
         LandUnit unit = obj.GetComponent<LandUnit>();
 
-        unit.UnitInit(this, faction, landUnitData[unitId]);
+        unit.UnitInit(this, UIManager.instance,faction, landUnitData[unitId]);
         unit.SetupPosition(hex);
         unit.ShowHideSprite(show);
 
@@ -571,10 +584,16 @@ public class GameManager : MonoBehaviour
 
     public void Endturn()
     {
+        if (playerTurn == false)
+            return;
+
         if (curUnit != null)
             curUnit.ToggleBorder(false, Color.green);
 
-        UIManager.instance.CheckActiveUIPanel();
+        year++;
+        DialogManager.instance.ToggleAiMoveDialog(true);
+
+		UIManager.instance.CheckActiveUIPanel();
         EuropeManager.instance.UpdateShipInTransitTurn();
 
 		Debug.Log("End Turn");
@@ -621,6 +640,8 @@ public class GameManager : MonoBehaviour
 		playerTurn = true;
 		SelectPlayerFirstUnit();
 		AccumulateStockAllTowns();
+
+        DialogManager.instance.ToggleAiMoveDialog(false);
 	}
 
 	public void HideOtherLandUnits(Unit thisUnit)
@@ -693,6 +714,123 @@ public class GameManager : MonoBehaviour
 		{
 			Debug.Log("Old Ship");
 			MoveEuropeanShip(ship);
+		}
+	}
+
+	private IEnumerator ShowCasualtyReportWait(float seconds)
+	{
+		//attacking animation
+		yield return new WaitForSeconds(seconds);
+		Debug.Log("Show Combat Dialog");
+		DialogManager.instance.ToggleCombatPanel(true);
+	}
+
+	private void CalculateCombatLogic(Unit ourUnit, Unit enemyUnit)
+	{
+		if (ourUnit.Strength > enemyUnit.Strength)
+		{
+			winner = ourUnit;
+			loser = enemyUnit;
+		}
+		else if (ourUnit.Strength < enemyUnit.Strength)
+		{
+			winner = enemyUnit;
+			loser = ourUnit;
+		}
+		else//draw
+		{
+			int n = Random.Range(0, 2);
+
+			if (n == 0)
+			{
+				winner = ourUnit;
+				loser = enemyUnit;
+			}
+			else
+			{
+				winner = enemyUnit;
+				loser = ourUnit;
+			}
+		}
+	}
+
+	public void SetupDeadUnit(Unit deadUnit)
+	{
+		Faction faction = deadUnit.Faction;
+		Hex hex = deadUnit.CurHex;
+
+		if (deadUnit.UnitType == UnitType.Naval)
+		{
+			NavalUnit ship = (NavalUnit)deadUnit;
+
+			foreach (LandUnit passenger in ship.Passengers)
+			{
+				if (hex.UnitsInHex.Contains(passenger))
+					hex.UnitsInHex.Remove(passenger);
+
+				faction.Units.Remove(passenger);
+				Destroy(passenger.gameObject);
+			}
+		}
+
+		if (hex.UnitsInHex.Contains(deadUnit))
+			hex.UnitsInHex.Remove(deadUnit);
+
+		faction.Units.Remove(deadUnit);
+		Destroy(deadUnit.gameObject);
+	}
+
+	private void ShowMilitaryResultDialog()
+	{
+		DialogManager.instance.ShowCombatResult(winner, loser);
+	}
+
+	private IEnumerator ShowUnitDies(float seconds, Unit winner, Unit loser)
+	{
+		yield return new WaitForSeconds(seconds);
+		Debug.Log("Hide Combat Dialog");
+		DialogManager.instance.ToggleCombatPanel(false);
+
+		//loser dies animation
+		Debug.Log("Animation");
+
+		SetupDeadUnit(loser);
+		ShowMilitaryResultDialog();
+	}
+
+	public void StartCombat(Unit attacker, Unit defender)
+	{
+		DialogManager.instance.CombatAnalysisInit(attacker, defender);
+		StartCoroutine(ShowCasualtyReportWait(0.5f));
+
+		CalculateCombatLogic(attacker, defender);
+
+		StartCoroutine(ShowUnitDies(4f, winner, loser));
+	}
+
+	public void ShowFirstKingDialogText()
+	{
+		DialogManager.instance.ShowFirstKingQuestDialogText();
+	}
+
+	public bool CheckIfAroundHexHasTown(Hex hex)
+	{
+		return HexCalculator.CheckIfHexAroundHasTown(allHexes, hex);
+	}
+
+	public void CheckUnmetFaction(Unit unit)
+	{
+		Faction faction = null;
+
+		if (unit.Faction == playerFaction)
+			faction = HexCalculator.CheckNeverMetFaction(allHexes, unit);
+		else if (unit.Faction.MetByPlayer == false)
+			faction = HexCalculator.UnMetFactionCheckForPlayer(allHexes, unit);
+
+		if (faction != null)
+		{
+			curForeignFaction = faction;
+			DialogManager.instance.ToggleForeignDialog(true);
 		}
 	}
 }

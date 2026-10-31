@@ -73,7 +73,11 @@ public class Unit : MonoBehaviour, IPointerClickHandler
     protected bool visible = false;
     public bool Visible { get { return visible; } set { visible = value; } }
 
-    [Header("Unit")]
+	[SerializeField]
+	protected Unit targetUnit;
+	public Unit TargetUnit { get { return targetUnit; } set { targetUnit = value; } }
+
+	[Header("Unit")]
     [SerializeField]
     protected SpriteRenderer unitSprite;
     public SpriteRenderer UnitSprite { get { return unitSprite; } }
@@ -86,7 +90,10 @@ public class Unit : MonoBehaviour, IPointerClickHandler
     [SerializeField]
     protected SpriteRenderer borderSprite;
 
-    [SerializeField]
+	[SerializeField]
+	protected UIManager uiMgr;
+
+	[SerializeField]
     protected GameManager gameMgr;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -161,7 +168,13 @@ public class Unit : MonoBehaviour, IPointerClickHandler
                 if (faction == gameMgr.PlayerFaction)//same side unit
                     gameMgr.CurUnit.PrepareMoveToHex(curHex);
                 else//diff side unit
-                    Debug.Log($"{gameMgr.CurUnit} Attacks {unitName}");
+                {
+					Debug.Log($"{gameMgr.CurUnit} Attacks {unitName}");
+                    if (curHex.MoveCost > movePoint)
+                        return;
+
+                    gameMgr.CurUnit.AttackUnit(curHex, this);
+				}
             }
         }
     }
@@ -221,4 +234,23 @@ public class Unit : MonoBehaviour, IPointerClickHandler
                 gameMgr.ClearDarkFogAroundEveryUnit(faction);
         }
     }
+
+	public void AttackUnit(Hex target, Unit defender) //Begin to Attack
+	{
+		//Debug.Log($"MoveCost-{target.MoveCost}");
+		//Debug.Log($"UnitMovementP-{movePoint}");
+		//Debug.Log("Attack");
+
+		if (target.MoveCost > movePoint)
+			return;
+
+		//isMoving = true;
+		targetHex = target;
+		targetUnit = defender;
+		//Debug.Log($"Target Pos:{targetHex.transform.position.x},{targetHex.transform.position.y}");
+
+		//Attack Animation
+
+		gameMgr.StartCombat(this, defender);
+	}
 }

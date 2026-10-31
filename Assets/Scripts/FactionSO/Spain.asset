@@ -18,4 +18,5 @@ MonoBehaviour:
   shieldIcon: {fileID: 21300000, guid: 9175d3e083cf9864dbee1e933b4b48d8, type: 3}
   unitIcon: {fileID: 21300000, guid: 53aea224f71938547a2839d2ba7f1fae, type: 3}
   townIcon: {fileID: 6132618406234632, guid: 85a10edb256389b48b6c41fec4cc9af8, type: 3}
+  leaderSprite: {fileID: 21300000, guid: 53aea224f71938547a2839d2ba7f1fae, type: 3}
   isTropicalNatives: 0
