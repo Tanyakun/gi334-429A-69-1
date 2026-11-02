@@ -20,3 +20,4 @@ MonoBehaviour:
   shipIcon: {fileID: 6230221064597469727, guid: e3857a7ceec1d5b4e8e2e7c2c6627fc1, type: 3}
   armed: 0
   cargoHoldNum: 2
+  price: 1000

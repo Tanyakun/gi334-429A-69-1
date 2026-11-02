@@ -16,7 +16,9 @@ public enum UnitStatus
     Clearing,
     Building,
     WorkInField,
-    WorkInTown
+    WorkInTown,
+    Hidden,
+    ToBoard
 }
 
 public class Unit : MonoBehaviour, IPointerClickHandler
@@ -89,6 +91,16 @@ public class Unit : MonoBehaviour, IPointerClickHandler
     [Header("Border")]
     [SerializeField]
     protected SpriteRenderer borderSprite;
+
+	[Header("Status")]
+	[SerializeField]
+	protected SpriteRenderer statusSprite;
+	public SpriteRenderer StatusSprite { get { return statusSprite; } }
+
+	[Header("Status Sprites")]
+	[SerializeField]
+	private Sprite[] statusSpritesList;
+	public Sprite[] StatusSpritesList { get { return statusSpritesList; } }
 
 	[SerializeField]
 	protected UIManager uiMgr;
@@ -252,5 +264,27 @@ public class Unit : MonoBehaviour, IPointerClickHandler
 		//Attack Animation
 
 		gameMgr.StartCombat(this, defender);
+	}
+
+	public void ChangeStatusIcon()
+	{
+		if (statusSprite == null)
+			return;
+
+		switch (unitStatus)
+		{
+			case UnitStatus.Clearing:
+				statusSprite.gameObject.SetActive(true);
+				statusSprite.sprite = statusSpritesList[0];
+				break;
+			case UnitStatus.Building:
+				statusSprite.gameObject.SetActive(true);
+				statusSprite.sprite = statusSpritesList[1];
+				break;
+			default:
+				statusSprite.gameObject.SetActive(false);
+				statusSprite.sprite = null;
+				break;
+		}
 	}
 }
