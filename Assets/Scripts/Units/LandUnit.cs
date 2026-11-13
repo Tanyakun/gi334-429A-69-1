@@ -3,26 +3,33 @@ using UnityEngine.InputSystem;
 
 public enum LandUnitType
 {
-    FreeColonists,
-    VeteranSoldiers,
-    HardyPioneers,
-    PlainIndians,
-    TropicalIndians,
-    SeasonedScouts,
-    Farmers,
-    Fishermen,
-    Lumberjacks,
-    Carpenters,
-    OreMiners,
-    Blacksmiths,
-	FurTrappers,
-	FurTraders,
+	FreeColonists,
+	VeteranSoldiers,
+	HardyPioneers,
+	PlainIndians,
+	TropicalIndians,
+	SeasonedScouts,
+	Farmers,
+	Fishermen,
+	Lumberjacks,
+	Carpenters,
+	OreMiners,
+	Blacksmiths,
+	SugarPlanters,
+	TobaccoPlanters,
 	CottonPlanters,
+	FurTrappers,
+	SilverMiners,
+	Ranchers,
+	RumDistillers,
+	Tobacconists,
 	CottonWeavers,
-	Missionarys,
-	Statesmans,
+	FurTraders,
+	Missionaries,
+	FirebrandPreachers,
+	Statesmen,
 	Gunsmiths,
-	Criminals
+	PettyCriminals
 }
 
 public class LandUnit : Unit
@@ -146,7 +153,8 @@ public class LandUnit : Unit
         {
             unitStatus = UnitStatus.Clearing;
             toolsNum -= 20;
-        }
+            ChangeStatusIcon();
+		}
     }
 
     public void BuildSettlement()
@@ -180,7 +188,8 @@ public class LandUnit : Unit
         {
             unitStatus = UnitStatus.Building;
             toolsNum -= 20;
-        }
+            ChangeStatusIcon();
+		}
     }
 
     public override void PrepareMoveToHex(Hex targetHex) //Begin to move by RC or AI auto movement
@@ -216,7 +225,10 @@ public class LandUnit : Unit
     {
         base.StayOnHex(hex);
 
-        gameMgr.CheckUnmetFaction(this);
+        if (destinationHex != null)
+            CheckMoveToDestination();
+
+		gameMgr.CheckUnmetFaction(this);
 
         if (hex.HexType != HexType.Ocean)
             return;

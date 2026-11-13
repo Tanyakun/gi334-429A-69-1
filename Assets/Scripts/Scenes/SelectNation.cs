@@ -58,6 +58,12 @@ public class SelectNation : MonoBehaviour
 	[SerializeField] private TMP_Text specialUnitDescriptionText;
 
 	[SerializeField]
+	private GameObject blackPanel;
+
+	[SerializeField]
+	private GameObject[] panels;
+
+	[SerializeField]
 	private string nextScene = "Map01";
 
 	[SerializeField]
@@ -148,5 +154,23 @@ public class SelectNation : MonoBehaviour
 	{
 		Settings.playerNationId = index;
 		SceneManager.LoadScene(nextScene);
+	}
+
+	public void ShowKingsCommand()
+	{
+		blackPanel.SetActive(true);
+		panels[0].SetActive(true);
+	}
+
+	public void ShowPrepareToLeave()
+	{
+		panels[0].SetActive(false);
+		panels[1].SetActive(true);
+	}
+
+	public void ShowLeftThePort()
+	{
+		panels[1].SetActive(false);
+		panels[2].SetActive(true);
 	}
 }

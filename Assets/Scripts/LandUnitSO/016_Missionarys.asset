@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: 016_Missionarys
   m_EditorClassIdentifier: Assembly-CSharp::LandUnitData
   unitName: Missionarys
-  landUnitType: 16
+  landUnitType: 22
   strength: 1
   movePointMax: 3
   visualRange: 1

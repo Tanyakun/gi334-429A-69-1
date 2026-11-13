@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: 012_FurTrappers
   m_EditorClassIdentifier: Assembly-CSharp::LandUnitData
   unitName: Fur Trappers
-  landUnitType: 12
+  landUnitType: 15
   strength: 1
   movePointMax: 3
   visualRange: 1

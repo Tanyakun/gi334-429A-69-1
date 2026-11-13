@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: 015_CottonWeavers
   m_EditorClassIdentifier: Assembly-CSharp::LandUnitData
   unitName: Cotton Weavers
-  landUnitType: 15
+  landUnitType: 20
   strength: 1
   movePointMax: 3
   visualRange: 1
@@ -21,3 +21,4 @@ MonoBehaviour:
   armed: 0
   hasMusket: 0
   hasHorse: 0
+  price: 0

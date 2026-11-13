@@ -234,8 +234,11 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
 			return;
 
 		//Formula to Adjust NormalYield *
+		int result = gameMgr.GetIfProductIDDoubledFromExpert(hex);
 
-
+		if (result == id)
+			actualYield[id] = normalYield[id] * 2;
+		else
 		//convert normal Yield to actual yield
 		actualYield[id] = normalYield[id];
 	}
