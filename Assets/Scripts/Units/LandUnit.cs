@@ -221,25 +221,25 @@ public class LandUnit : Unit
         unitStatus = UnitStatus.OnBoard;
     }
 
-    protected override void StayOnHex(Hex hex)
-    {
-        base.StayOnHex(hex);
+	protected override void StayOnHex(Hex hex)
+	{
+		base.StayOnHex(hex);
 
-        if (destinationHex != null)
-            CheckMoveToDestination();
+		if (destinationHex != null)
+			CheckMoveToDestination();
 
 		gameMgr.CheckUnmetFaction(this);
 
-        if (faction == gameMgr.PlayerFaction)
-            gameMgr.CheckIfFirstTimeMakeLandfall(curHex);
+		if (faction == gameMgr.PlayerFaction)
+			gameMgr.CheckIfFirstTimeMakeLandfall(curHex);
 
-        if (hex.HexType != HexType.Ocean)
-            return;
+		if (hex.HexType != HexType.Ocean)
+			return; //after this will be boarding ship process
 
-        //Check again if this ship can be boarded
-        NavalUnit ship = gameMgr.CheckIfHexHasOurShipToBoard(hex);
+		//Check again if this ship can be boarded
+		NavalUnit ship = gameMgr.CheckIfHexHasOurShipToBoard(hex);
 
-        if (ship != null)
-            BoardingShip(ship);
-    }
+		if (ship != null)
+			BoardingShip(ship);
+	}
 }

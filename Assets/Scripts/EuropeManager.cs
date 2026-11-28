@@ -206,7 +206,7 @@ public class EuropeManager : MonoBehaviour
 	{
 		int n = Random.Range(0, 100);
 
-		if (n < 50)
+		if (n < 10)
 		{
 			int max = GameManager.instance.LandUnitData.Length;
 			int id = Random.Range(0, max);
