@@ -156,6 +156,11 @@ public class SelectNation : MonoBehaviour
 		SceneManager.LoadScene(nextScene);
 	}
 
+	public void BackMainMenu()
+	{
+		SceneManager.LoadScene(BackScene);
+	}
+
 	public void ShowKingsCommand()
 	{
 		blackPanel.SetActive(true);

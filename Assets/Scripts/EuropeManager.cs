@@ -29,6 +29,8 @@ public class EuropeManager : MonoBehaviour
 	private List<LandUnit> landUnitsInEurope; //people waiting at the port
 	public List<LandUnit> LandUnitsInEurope { get { return landUnitsInEurope; } set { landUnitsInEurope = value; } }
 
+	private int normalStock = 500;
+
 	public static EuropeManager instance;
 
 	void Awake()
@@ -57,7 +59,7 @@ public class EuropeManager : MonoBehaviour
 			europeStocks[i] =
 				new EUStock(i,
 				gameMgr.ProductData[i].startBid, gameMgr.ProductData[i].startAsk,
-				500);
+				normalStock);
 		}
 	}
 
@@ -144,9 +146,18 @@ public class EuropeManager : MonoBehaviour
 		shipsReachEurope.Clear();
 	}
 
-	public void UpdateEuropePrice(int i, int increment)
+	public void UpdateEuropePrice(int i)
 	{
-		europeStocks[i].UpdatePrice(increment);
+		int diffStock = europeStocks[i].Quantity - normalStock;
+		//Debug.Log($"Diff Stock-{i} = {diffStock}");
+
+		int diffPrice = diffStock / -100;
+		//Debug.Log($"Diff Price-{i} = {diffPrice}");
+
+		europeStocks[i].UpdatePrice(diffPrice);
+
+		if (diffPrice != 0)
+			DialogManager.instance.PriceChangeNotification(i, europeStocks[i].BidPrice);
 	}
 
 	public void AllowToGoToNewWorld(NavalUnit ship)
@@ -180,5 +191,29 @@ public class EuropeManager : MonoBehaviour
 
 		foreach (LandUnit unit in unitsToRemove)
 			landUnitsInEurope.Remove(unit);
+	}
+
+	public void ConsumeEUStock()
+	{
+		for (int i = 0; i < europeStocks.Length; i++)
+		{
+			europeStocks[i].UpdateQuantity(Random.Range(-1, -25));
+			UpdateEuropePrice(i);
+		}
+	}
+
+	public void RandomImmigrantsToNewWorld()
+	{
+		int n = Random.Range(0, 100);
+
+		if (n < 50)
+		{
+			int max = GameManager.instance.LandUnitData.Length;
+			int id = Random.Range(0, max);
+			if (id == 3 || id == 4)//Indian
+				return;
+			UIManager.instance.CreateRandomImmigrantsUnitDragInEuropePort(id);
+			DialogManager.instance.ImmigrantsNotification(id);
+		}
 	}
 }

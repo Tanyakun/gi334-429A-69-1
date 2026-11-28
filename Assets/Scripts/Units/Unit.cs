@@ -189,7 +189,10 @@ public class Unit : MonoBehaviour, IPointerClickHandler
                     if (curHex.MoveCost > movePoint)
                         return;
 
-                    gameMgr.CurUnit.AttackUnit(curHex, this);
+                    if (faction.AtPeaceWithPlayer == false)//normal attack
+                        gameMgr.CurUnit.AttackUnit(curHex, this);
+                    else//declare war
+                        gameMgr.ToAttackNationAtPeace(this);
 				}
             }
         }
@@ -301,7 +304,7 @@ public class Unit : MonoBehaviour, IPointerClickHandler
 
 		//Find destination hex
 
-		Debug.Log($"dest:{destinationHex.X}, {destinationHex.Y}");
+		//Debug.Log($"dest:{destinationHex.X}, {destinationHex.Y}");
 		nextHex = HexCalculator.FindNextHexToGo(this, CurHex, destinationHex, gameMgr.AllHexes);
 
 		if (nextHex == null)

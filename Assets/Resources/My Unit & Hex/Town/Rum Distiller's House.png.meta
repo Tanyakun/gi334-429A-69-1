@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 67401be40057f4e4e8ac4e20a2b36cff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4941388910836960015
+    second: Rum Distiller's House_0
+  - first:
+      213: -2825437721269055359
+    second: Rum Distiller's House_1
+  - first:
+      213: 8027166140429909723
+    second: Rum Distiller's House_2
+  - first:
+      213: 1089542451726888188
+    second: Rum Distiller's House_3
+  - first:
+      213: -2544161216062695661
+    second: Rum Distiller's House_4
+  - first:
+      213: 8417528410958420604
+    second: Rum Distiller's House_5
+  - first:
+      213: 7128463524160351271
+    second: Rum Distiller's House_6
+  - first:
+      213: 4527596847639533056
+    second: Rum Distiller's House_7
+  - first:
+      213: 5626642849464589348
+    second: Rum Distiller's House_8
+  - first:
+      213: 3768987756992367519
+    second: Rum Distiller's House_9
+  - first:
+      213: -6671104476656072043
+    second: Rum Distiller's House_10
+  - first:
+      213: 7555391883315116604
+    second: Rum Distiller's House_11
+  - first:
+      213: -5174560863813184525
+    second: Rum Distiller's House_12
+  - first:
+      213: -8256605568138581213
+    second: Rum Distiller's House_13
+  - first:
+      213: 1253493884805314837
+    second: Rum Distiller's House_14
+  - first:
+      213: 2622249125125607474
+    second: Rum Distiller's House_15
+  - first:
+      213: 5697559994830579784
+    second: Rum Distiller's House_16
+  - first:
+      213: 8639456209745427850
+    second: Rum Distiller's House_17
+  - first:
+      213: 95774361248835080
+    second: Rum Distiller's House_18
+  - first:
+      213: 2732630265615315786
+    second: Rum Distiller's House_19
+  - first:
+      213: -6413951041783607880
+    second: Rum Distiller's House_20
+  - first:
+      213: 322069743380685711
+    second: Rum Distiller's House_21
+  - first:
+      213: -7154153220928003352
+    second: Rum Distiller's House_22
+  - first:
+      213: -6470844923221859831
+    second: Rum Distiller's House_23
+  - first:
+      213: 1461525281529320095
+    second: Rum Distiller's House_24
+  - first:
+      213: -8429942923705696994
+    second: Rum Distiller's House_25
+  - first:
+      213: -5204105753568975642
+    second: Rum Distiller's House_26
+  - first:
+      213: -3687064241907114763
+    second: Rum Distiller's House_27
+  - first:
+      213: 5436972676984600234
+    second: Rum Distiller's House_28
+  - first:
+      213: -8652787360046752313
+    second: Rum Distiller's House_29
+  - first:
+      213: 8036234402683730486
+    second: Rum Distiller's House_30
+  - first:
+      213: 2185477059356529551
+    second: Rum Distiller's House_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rum Distiller's House_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 701
+        width: 28
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4328857f8ac6bb0800000000000000
+      internalID: -4941388910836960015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_1
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 760
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180d4c0cc570ac8d0800000000000000
+      internalID: -2825437721269055359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_2
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 749
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde3e513319366f60800000000000000
+      internalID: 8027166140429909723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_3
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 690
+        width: 42
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfca3e25615de1f00800000000000000
+      internalID: 1089542451726888188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_4
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 756
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317d1418ad251bcd0800000000000000
+      internalID: -2544161216062695661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_5
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 732
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a5fe5ed7111d470800000000000000
+      internalID: 8417528410958420604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_6
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 731
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c28e79ec36de260800000000000000
+      internalID: 7128463524160351271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_7
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 705
+        width: 123
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0069bbd385145de30800000000000000
+      internalID: 4527596847639533056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_8
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 731
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c14504cd9d51e40800000000000000
+      internalID: 5626642849464589348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_9
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 680
+        width: 108
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b835265622e4430800000000000000
+      internalID: 3768987756992367519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_10
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 703
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a8561d2d97b63a0800000000000000
+      internalID: -6671104476656072043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_11
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 692
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3afddf33e42ad860800000000000000
+      internalID: 7555391883315116604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_12
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 711
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3d6c37f444038b0800000000000000
+      internalID: -5174560863813184525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_13
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 701
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b669c2bf4aa6d80800000000000000
+      internalID: -8256605568138581213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_14
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 692
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519f1f30c0e456110800000000000000
+      internalID: 1253493884805314837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_15
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 696
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230d0bf9fa9146420800000000000000
+      internalID: 2622249125125607474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 761
+        height: 681
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8486a5ad0acc11f40800000000000000
+      internalID: 5697559994830579784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_17
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 680
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d3b6226a385e770800000000000000
+      internalID: 8639456209745427850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_18
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 671
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806a3dc2642445100800000000000000
+      internalID: 95774361248835080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_19
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 682
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a437b7c9fb04ce520800000000000000
+      internalID: 2732630265615315786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_20
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 680
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdcdb392811df6a0800000000000000
+      internalID: -6413951041783607880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_21
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 680
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f836b17a9b8387400800000000000000
+      internalID: 322069743380685711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_22
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 667
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2aed5cc8757bc90800000000000000
+      internalID: -7154153220928003352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_23
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 671
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902a8ba83d0f236a0800000000000000
+      internalID: -6470844923221859831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_24
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 671
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92dec30081684410800000000000000
+      internalID: 1461525281529320095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_25
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 63
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d34bb1393d20b80800000000000000
+      internalID: -8429942923705696994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_26
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 53
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e464f0c36d47c7b0800000000000000
+      internalID: -5204105753568975642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_27
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 10
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fcd41d5b9ae4dcc0800000000000000
+      internalID: -3687064241907114763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_28
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 9
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6fb29e7d1047b40800000000000000
+      internalID: 5436972676984600234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_29
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 9
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd5c6f8dbf1be780800000000000000
+      internalID: -8652787360046752313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_30
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 14
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63abcb78c90768f60800000000000000
+      internalID: 8036234402683730486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's House_31
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 14
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8316bb6ecf545e10800000000000000
+      internalID: 2185477059356529551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rum Distiller's House_0: -4941388910836960015
+      Rum Distiller's House_1: -2825437721269055359
+      Rum Distiller's House_10: -6671104476656072043
+      Rum Distiller's House_11: 7555391883315116604
+      Rum Distiller's House_12: -5174560863813184525
+      Rum Distiller's House_13: -8256605568138581213
+      Rum Distiller's House_14: 1253493884805314837
+      Rum Distiller's House_15: 2622249125125607474
+      Rum Distiller's House_16: 5697559994830579784
+      Rum Distiller's House_17: 8639456209745427850
+      Rum Distiller's House_18: 95774361248835080
+      Rum Distiller's House_19: 2732630265615315786
+      Rum Distiller's House_2: 8027166140429909723
+      Rum Distiller's House_20: -6413951041783607880
+      Rum Distiller's House_21: 322069743380685711
+      Rum Distiller's House_22: -7154153220928003352
+      Rum Distiller's House_23: -6470844923221859831
+      Rum Distiller's House_24: 1461525281529320095
+      Rum Distiller's House_25: -8429942923705696994
+      Rum Distiller's House_26: -5204105753568975642
+      Rum Distiller's House_27: -3687064241907114763
+      Rum Distiller's House_28: 5436972676984600234
+      Rum Distiller's House_29: -8652787360046752313
+      Rum Distiller's House_3: 1089542451726888188
+      Rum Distiller's House_30: 8036234402683730486
+      Rum Distiller's House_31: 2185477059356529551
+      Rum Distiller's House_4: -2544161216062695661
+      Rum Distiller's House_5: 8417528410958420604
+      Rum Distiller's House_6: 7128463524160351271
+      Rum Distiller's House_7: 4527596847639533056
+      Rum Distiller's House_8: 5626642849464589348
+      Rum Distiller's House_9: 3768987756992367519
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

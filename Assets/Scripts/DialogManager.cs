@@ -8,6 +8,9 @@ public class DialogManager : MonoBehaviour
 	[SerializeField]
 	private DialogData[] dialogData;
 
+	[SerializeField]
+	private GameObject[] eventPanels;
+
 	public static DialogManager instance;
 
 	void Awake()
@@ -123,6 +126,17 @@ public class DialogManager : MonoBehaviour
 		string text = $"You can't build a settlement next to another settlement or village.";
 		dialogs[6].ShowNotiText(text);
 	}
+
+	public void ShowColonyNotifyBuildSettlement()
+	{
+		ToggleColonyDialog(true);
+		dialogs[6].NotifyAboutBuildingSettlement();
+	}
+
+	public void ToggleMakeLandfallEvent(bool flag)
+	{
+		eventPanels[1].SetActive(flag);
+	}
 	#endregion
 
 	#region King Dialog
@@ -137,6 +151,85 @@ public class DialogManager : MonoBehaviour
 		string text = "Establish few colonies and sell these raw materials to our market: <color=yellow>Sugar</color>," +
 			" <color=yellow>Tobacco</color> and <color=yellow>Cotton</color>.";
 		dialogs[5].ShowNotiText(text);
+	}
+	#endregion
+
+	#region Army Dialog
+    public void ToggleArmyDialog(bool flag)
+    {
+        dialogs[2].gameObject.SetActive(flag);
+    }
+
+    public void WhetherToDeclareWarOnNation()
+    {
+        GameManager.instance.CurForeignFaction.MetByPlayer = true;
+        dialogs[2].ToDeclareWarQuestion(GameManager.instance.CurForeignFaction);
+    }
+
+    public void LetsDeclarWarOnThem()//Map with Yes (Declare war on them) button
+    {
+        GameManager.instance.CurForeignFaction.AtPeaceWithPlayer = false;
+        dialogs[2].YouHaveDeclaredWarByAttack(GameManager.instance.CurForeignFaction);
+    }
+
+    public void AttackAfterDeclareWar()
+    {
+        ToggleArmyDialog(false);
+        if (GameManager.instance.CurTarget != null)
+        {
+            Unit defender = (Unit)GameManager.instance.CurTarget;
+            GameManager.instance.CurUnit.AttackUnit(defender.CurHex, defender);
+        }
+    }
+	#endregion
+
+	#region Scout Dialog
+	public void ToggleScoutDialog(bool flag)
+	{
+		dialogs[4].gameObject.SetActive(flag);
+	}
+
+	public void ToggleNewLandEvent(bool flag)
+	{
+		eventPanels[0].SetActive(flag);
+	}
+
+	public void ShowScoutToMakeLandFall()
+	{
+		dialogs[4].gameObject.SetActive(true);
+		dialogs[4].NotifyAboutMakingLandFall();
+	}
+	#endregion
+
+	#region Trade Dialog
+	public void PriceChangeNotification(int id, int newPrice)
+	{
+		dialogs[7].gameObject.SetActive(true);
+
+		string productName = GameManager.instance.ProductData[id].productName;
+		string newPriceString = newPrice.ToString();
+
+		dialogs[7].PriceInEuropeChange(productName, newPriceString);
+	}
+
+	public void ToggleTradeDialog(bool flag)
+	{
+		dialogs[7].gameObject.SetActive(flag);
+	}
+	#endregion
+
+	#region Religious Dialog
+	public void ToggleReligiousDialog(bool flag)
+	{
+		dialogs[8].gameObject.SetActive(flag);
+	}
+
+	public void ImmigrantsNotification(int id)
+	{
+		ToggleReligiousDialog(true);
+
+		string unitName = GameManager.instance.LandUnitData[id].unitName;
+		dialogs[8].NotifyAboutImmigrantsWaiting(unitName);
 	}
 	#endregion
 }

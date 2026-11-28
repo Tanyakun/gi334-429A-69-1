@@ -230,6 +230,9 @@ public class LandUnit : Unit
 
 		gameMgr.CheckUnmetFaction(this);
 
+        if (faction == gameMgr.PlayerFaction)
+            gameMgr.CheckIfFirstTimeMakeLandfall(curHex);
+
         if (hex.HexType != HexType.Ocean)
             return;
 

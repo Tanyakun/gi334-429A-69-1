@@ -117,7 +117,17 @@ public class GameManager : MonoBehaviour
 
 	[SerializeField]
 	private Faction curForeignFaction; //cur Faction that player's meeting
+	private Unit curTarget;
+
 	public Faction CurForeignFaction { get { return curForeignFaction; } set { curForeignFaction = value; } }
+
+	public object CurTarget { get; internal set; }
+
+    private bool foundNewLand = false; //has player found a new world?
+    public bool FoundNewLand { get { return foundNewLand; } set { foundNewLand = value; } }
+
+    private bool firstTimeMakeLandfall = false;
+    public bool FirstTimeMakeLandFall{ get { return firstTimeMakeLandfall; } set { firstTimeMakeLandfall = value; } }
 
 	public static GameManager instance;
 
@@ -649,7 +659,11 @@ public class GameManager : MonoBehaviour
 		SelectPlayerFirstUnit();
 		AccumulateStockAllTowns();
 
-        DialogManager.instance.ToggleAiMoveDialog(false);
+        EuropeManager.instance.RandomImmigrantsToNewWorld();
+
+        EuropeManager.instance.ConsumeEUStock();
+
+		DialogManager.instance.ToggleAiMoveDialog(false);
 	}
 
 	public void HideOtherLandUnits(Unit thisUnit)
@@ -1025,5 +1039,42 @@ public class GameManager : MonoBehaviour
 				break;
 		}
 		return productID;
+	}
+
+	public void ToAttackNationAtPeace(Unit defender)
+	{
+		if (defender.Faction != null)
+		{
+			curForeignFaction = defender.Faction;
+			curTarget = defender;
+			DialogManager.instance.ToggleArmyDialog(true);
+			DialogManager.instance.WhetherToDeclareWarOnNation();
+		}
+	}
+
+    public bool CheckIfHexAroundHasLand(Hex hex)
+    {
+        return HexCalculator.CheckIfHexAroundHasLand(allHexes, hex);
+	}
+
+    public void CheckIfFoundNewLand(Hex hex)
+    {
+        if (foundNewLand == false)
+        {
+            if (CheckIfHexAroundHasLand(hex))
+            {
+                DialogManager.instance.ToggleNewLandEvent(true);
+                foundNewLand = true;
+			}
+        }
+    }
+
+    public void CheckIfFirstTimeMakeLandfall(Hex hex)
+    {
+		if (firstTimeMakeLandfall == false && hex.HexType != HexType.Ocean)
+		{
+            DialogManager.instance.ToggleMakeLandfallEvent(true);
+            firstTimeMakeLandfall = true;
+		}
 	}
 }

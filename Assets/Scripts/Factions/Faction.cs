@@ -92,7 +92,55 @@ public class Faction : MonoBehaviour
         
     }
 
-    public void FactionInit(FactionData data)
+	public string GetNationName()
+	{
+		switch (nation)
+		{
+			case Nation.England:
+				return "England";
+
+			case Nation.France:
+				return "France";
+
+			case Nation.Spain:
+				return "Spain";
+
+			case Nation.Netherland:
+				return "The Netherlands";
+
+			case Nation.Portugal:
+				return "Portugal";
+
+			case Nation.Powhatan:
+				return "Powhatan";
+
+			case Nation.Wampanoag:
+				return "Wampanoag";
+
+			case Nation.MiKmaq:
+				return "Mi'kmaq";
+
+			case Nation.WendatHuron:
+				return "Wendat-Huron";
+
+			case Nation.Haudenosaunee:
+				return "Haudenosaunee";
+
+			case Nation.Mapuche:
+				return "Mapuche";
+
+			case Nation.Muisca:
+				return "Muisca";
+
+			case Nation.ItzaMaya:
+				return "Itza Maya";
+
+			default:
+				return nation.ToString();
+		}
+	}
+
+	public void FactionInit(FactionData data)
     {
         nation = data.nation;
         isEuropean = data.isEuropean;

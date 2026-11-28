@@ -90,7 +90,10 @@ public class NavalUnit : Unit
 
         gameMgr.CheckShipToEurope();
 
-        if (destinationHex != null)
+        if (faction == gameMgr.PlayerFaction)
+            gameMgr.CheckIfFoundNewLand(hex);
+
+		if (destinationHex != null)
             CheckMoveToDestination();
     }
 
