@@ -72,6 +72,9 @@ public class SelectNation : MonoBehaviour
 	[SerializeField]
 	private int index = 0;
 
+	[Header("Audio")]
+	[SerializeField] private SelectNationAudioController audioController;
+
 	private void Start()
 	{
 		if (leaderSprites == null || leaderSprites.Length == 0)
@@ -165,6 +168,9 @@ public class SelectNation : MonoBehaviour
 	{
 		blackPanel.SetActive(true);
 		panels[0].SetActive(true);
+
+		if (audioController != null)
+			audioController.PlayStoryMusic();
 	}
 
 	public void ShowPrepareToLeave()

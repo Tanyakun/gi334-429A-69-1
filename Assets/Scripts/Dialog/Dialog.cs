@@ -63,6 +63,7 @@ public class Dialog : MonoBehaviour
 	[SerializeField]
 	private TMP_Text[] defenderStrText;
 
+	[SerializeField]
 	private DialogManager dialogMgr;
 
 	// Start is called once before the first execution of Update after the MonoBehaviour is created

@@ -11,6 +11,9 @@ public class DialogManager : MonoBehaviour
 	[SerializeField]
 	private GameObject[] eventPanels;
 
+	[SerializeField]
+	private Map01AudioController map01AudioController;
+
 	public static DialogManager instance;
 
 	void Awake()
@@ -74,6 +77,11 @@ public class DialogManager : MonoBehaviour
 	public void ToggleCombatPanel(bool flag)
 	{
 		dialogs[9].gameObject.SetActive(flag);
+
+		if (flag)
+			map01AudioController.PlayFightPanelMusic();
+		else
+			map01AudioController.PlayGameplayMusic();
 	}
 
 	#region Foreign Dialog

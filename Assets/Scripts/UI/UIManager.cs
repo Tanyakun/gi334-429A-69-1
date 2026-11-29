@@ -152,6 +152,9 @@ public class UIManager : MonoBehaviour
 	private UnitDrag curUnitIcon; //current land Unit icon a player has selected
 	public UnitDrag CurUnitIcon { get { return curUnitIcon; } set { curUnitIcon = value; } }
 
+	[SerializeField]
+	private Map01AudioController map01AudioController;
+
 	public static UIManager instance;
 
     private void Awake()
@@ -264,7 +267,12 @@ public class UIManager : MonoBehaviour
 			DeleteAllCargoDragsInSlots(cargoSlots);
 		}
         townPanel.SetActive(show);
-    }
+
+		if (show)
+			map01AudioController.PlayTownPanelMusic();
+		else
+			map01AudioController.PlayGameplayMusic();
+	}
 
     public void SetupCurrentTown(Hex curHex, Hex[] aroundHexes)
     {
@@ -550,6 +558,11 @@ public class UIManager : MonoBehaviour
 			SetupStockSlotsEurope();
 			UpdateMoneyEuropeText();
 		}
+
+		if (flag)
+			map01AudioController.PlayShipPanelMusic();
+		else
+			map01AudioController.PlayGameplayMusic();
 	}
 
 	public void CheckEuropePanel()

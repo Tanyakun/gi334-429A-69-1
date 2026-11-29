@@ -66,14 +66,17 @@ public class LandUnit : Unit
     private NavalUnit transportShip;
     public NavalUnit TransportShip { get { return transportShip; } set { transportShip = value; } }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+	[SerializeField]
+	private Map01AudioController map01AudioController;
 
-    // Update is called once per frame
-    protected override void Update()
+	// Start is called once before the first execution of Update after the MonoBehaviour is created
+	void Start()
+	{
+		map01AudioController = FindFirstObjectByType<Map01AudioController>();
+	}
+
+	// Update is called once per frame
+	protected override void Update()
     {
         base.Update();
 
@@ -154,6 +157,8 @@ public class LandUnit : Unit
             unitStatus = UnitStatus.Clearing;
             toolsNum -= 20;
             ChangeStatusIcon();
+
+			map01AudioController.PlayWoodcuttingSFX();
 		}
     }
 
@@ -189,6 +194,8 @@ public class LandUnit : Unit
             unitStatus = UnitStatus.Building;
             toolsNum -= 20;
             ChangeStatusIcon();
+
+			map01AudioController.PlayConstructionSFX();
 		}
     }
 

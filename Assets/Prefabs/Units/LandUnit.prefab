@@ -205,9 +205,10 @@ MonoBehaviour:
   borderSprite: {fileID: 3643230956228529744}
   statusSprite: {fileID: 2421965354145153882}
   statusSpritesList:
-  - {fileID: 2706847909433466011, guid: 9e03fd146bd4b4644b2ec0de85311b0c, type: 3}
-  - {fileID: 6666543045610260801, guid: 435a92f8c08145c4598505f3ac5c9e56, type: 3}
-  - {fileID: -8551183728070445451, guid: 19068bf6a84dd854694a8f09a50d7f36, type: 3}
+  - {fileID: -1301799102976456305, guid: 4c50c882770765c4ab632c2545aac732, type: 3}
+  - {fileID: 6041240624108988605, guid: 5a793d0cc1377da47a3c8e31ef406ea7, type: 3}
+  - {fileID: -8820715720815460284, guid: 97e2592c852122c498283e4ed7901549, type: 3}
+  destinationHex: {fileID: 0}
   uiMgr: {fileID: 0}
   gameMgr: {fileID: 0}
   landUnitType: 0
